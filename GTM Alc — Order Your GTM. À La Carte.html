@@ -1,0 +1,428 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f0">
+  <meta name="description" content="No set menu. Buy ready-made GTM solutions in one click, or request a custom build. GTM Alc is the à la carte GTM kitchen.">
+  <meta property="og:title" content="GTM Alc — Order Your GTM. À La Carte.">
+  <meta property="og:description" content="Ready-made GTM solutions you can buy today, plus custom builds on request.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <title>GTM Alc — Order Your GTM. À La Carte.</title>
+  <script>
+    (function(){try{var t=localStorage.getItem("gtm-alc-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light"}})();
+  </script>
+  <!-- Checkout SDK (Polar embedded checkout). Swap provider in APP_CONFIG.checkout below if you change MoR. -->
+  <script src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.6.1/dist/embed.global.js" defer></script>
+  <style>
+    :root{--bg:#fff9f0;--surface:#fff;--paper:#fffdf8;--ink:#202321;--ink-inv:#fff9f0;--muted:#555c57;--text-2:#3d443f;--line:#d8d0c4;--line-2:#e5ddd0;--grid:rgba(32,35,33,.06);--orange:#bd4526;--orange-hover:#96381f;--orange-bright:#f56b45;--accent:#873019;--mint:#c8e7d5;--yellow:#f7cb67;--band-mint:#edf3e9;--band-mint-line:#d8e2d6;--band-warm:#f4e5d5;--band-warm-line:#c9b8a7;--note-bg:#fff1e5;--bad:#b3261e;--bad-bg:#fdecea;--good:#1d6b43;--good-bg:#e4f3ea;--code-bg:#202321;--code-ink:#f3eee4;--nav-bg:#fff9f0;--display:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--sans:"DM Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color-scheme:light}
+    :root[data-theme="dark"]{--bg:#151816;--surface:#212522;--paper:#1c201d;--ink:#f3eee4;--ink-inv:#151816;--muted:#aab1ab;--text-2:#c4cac4;--line:#363c37;--line-2:#2b312c;--grid:rgba(243,238,228,.05);--accent:#ff9a7d;--band-mint:#18211c;--band-mint-line:#2a372e;--band-warm:#241d17;--band-warm-line:#3d3226;--note-bg:#2c2019;--bad:#ff9a92;--bad-bg:#2e1b1a;--good:#7fd6a5;--good-bg:#17261e;--code-bg:#0f1210;--nav-bg:#151816;color-scheme:dark}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);transition:background .2s,color .2s;-webkit-font-smoothing:antialiased}
+    button,input,textarea,select{font:inherit;color:inherit}a{color:inherit;text-underline-offset:4px}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}:focus-visible{outline:3px solid var(--orange-bright);outline-offset:3px}
+    .skip{position:absolute;left:-999px;top:8px;z-index:30;padding:12px 16px;background:var(--surface)}.skip:focus{left:8px}
+    .wrap{width:min(1200px,calc(100% - 40px));margin-inline:auto}.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}.mono{font-family:var(--mono)}
+    .eyebrow{display:inline-block;margin:0 0 20px;padding:6px 11px;border:2px solid var(--ink);border-radius:6px;background:var(--yellow);color:#202321;font:500 11.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;box-shadow:2px 2px 0 var(--ink);transform:rotate(-1.5deg)}
+    /* nav */
+    .nav{position:sticky;top:0;z-index:20;background:var(--nav-bg);border-bottom:2px solid var(--ink)}.nav-inner{height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .wordmark{font:800 26px var(--display);letter-spacing:-.05em;text-decoration:none}.wordmark i{color:var(--orange-bright);font-style:normal}
+    .links{display:flex;align-items:center;gap:26px}.links a{text-decoration:none;font-size:15px;font-weight:600}.links a:hover{text-decoration:underline;text-decoration-thickness:2px}
+    .nav-actions{display:flex;align-items:center;gap:10px}.icon-btn{width:42px;height:42px;display:inline-grid;place-items:center;border:2px solid var(--ink);border-radius:10px;background:var(--surface);font-size:18px;box-shadow:2px 2px 0 var(--ink);transition:transform .12s,box-shadow .12s}.icon-btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}.icon-btn:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink)}.theme-toggle .moon{display:none}:root[data-theme="dark"] .theme-toggle .sun{display:none}:root[data-theme="dark"] .theme-toggle .moon{display:block}.menu-trigger{display:none;width:auto;padding:0 14px;font-weight:700;font-size:14px}
+    .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border:2px solid var(--ink);border-radius:10px;background:var(--surface);text-decoration:none;font-weight:700;font-size:15px;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s;white-space:nowrap}.btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}.btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}.btn.primary{background:var(--orange-bright);color:#202321}.btn.small{min-height:40px;padding:8px 14px;font-size:14px;box-shadow:2px 2px 0 var(--ink)}.btn.small:hover{box-shadow:4px 4px 0 var(--ink)}.btn.ghost{background:var(--surface)}
+    /* hero */
+    .hero-bg{position:relative;overflow:hidden;border-bottom:2px solid var(--ink);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;background-position:-1px -1px}
+    .shape{position:absolute;z-index:0;pointer-events:none}.sh-circle{right:12%;top:7%;width:72px;height:72px;border:2px solid #202321;border-radius:50%;background:var(--mint)}.sh-square{right:3%;top:9%;width:56px;height:56px;border:2px solid #202321;border-radius:10px;background:var(--orange-bright);transform:rotate(14deg)}.sh-star{right:1.5%;bottom:5%;width:96px;height:96px}
+    .hero{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding:84px 0 96px}
+    .hero h1{margin:0 0 22px;font:800 clamp(44px,5vw,76px)/.98 var(--display);letter-spacing:-.05em}.hero h1 em{font-style:normal;color:var(--orange-bright)}
+    .hero-copy>p.lead{max-width:520px;margin:0;color:var(--text-2);font-size:19px;line-height:1.55}.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}.hero-meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:28px;color:var(--muted);font:12.5px var(--mono)}.hero-meta span:before{content:"✓ ";color:var(--good);font-weight:700}
+    .win{border:2px solid var(--ink);border-radius:14px;background:var(--surface);box-shadow:8px 8px 0 var(--ink);overflow:hidden}.win-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:2px solid var(--ink);background:var(--yellow);color:#202321}.win-bar i{width:12px;height:12px;border:2px solid #202321;border-radius:50%;background:#fff9f0}.win-bar i:nth-child(1){background:var(--orange-bright)}.win-bar i:nth-child(3){background:var(--mint)}.win-bar span{margin-left:8px;color:#202321;font:500 11.5px var(--mono)}
+    .win-body{display:grid;grid-template-columns:1fr 1fr}.pane{padding:16px 16px 18px;min-width:0}.pane+.pane{border-left:2px solid var(--ink);background:var(--code-bg);color:var(--code-ink)}.pane h3{margin:0 0 10px;font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.pane+.pane h3{color:var(--mint)}.pane pre{margin:0;font:12px/1.65 var(--mono);white-space:pre-wrap;word-break:break-word}.k{color:var(--orange-bright)}.s{color:var(--yellow)}.m{color:var(--mint)}.x{color:var(--bad)}
+    .win-foot{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px;border-top:2px solid var(--ink);background:var(--paper)}.chip{padding:3px 10px;border:2px solid var(--ink);border-radius:6px;background:var(--surface);font:500 11px var(--mono)}
+    /* marquee */
+    .ticker{border-bottom:2px solid var(--ink);overflow:hidden;padding:14px 0;background:var(--yellow);color:#202321}.ticker-track{display:flex;width:max-content;animation:scroll 40s linear infinite}.ticker-track span{display:inline-flex;align-items:center;white-space:nowrap;font:800 18px var(--display);text-transform:uppercase;letter-spacing:.01em}.ticker-track span:after{content:"✱";margin:0 26px;color:var(--orange);font-size:20px}@keyframes scroll{to{transform:translateX(-50%)}}
+    /* sections */
+    .section{padding:92px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:40px}.section-head h2,.final-cta h2{margin:0;font:800 clamp(34px,4.4vw,56px)/1.02 var(--display);letter-spacing:-.045em}.section-head p{max-width:440px;margin:0;color:var(--text-2)}
+    .filters{display:flex;gap:10px;overflow:auto;padding:4px 6px 16px;margin:0 -6px 6px;scrollbar-width:thin}.filter{flex:none;min-height:40px;padding:8px 16px;border:2px solid var(--ink);border-radius:8px;background:var(--surface);font-size:14px;font-weight:700;box-shadow:2px 2px 0 var(--ink)}.filter:hover{transform:translate(-1px,-1px)}.filter[aria-pressed="true"]{background:var(--ink);color:var(--ink-inv)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .card{display:flex;flex-direction:column;border:2px solid var(--ink);border-radius:14px;background:var(--surface);box-shadow:5px 5px 0 var(--ink);overflow:hidden;transition:transform .14s,box-shadow .14s}.card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+    .cover{position:relative;height:164px;display:grid;place-items:center;padding:38px 20px 14px;border-bottom:2px solid var(--ink)}.cover svg{width:100%;height:100%;max-width:200px}.cover.stripes{background:repeating-linear-gradient(135deg,var(--paper) 0 12px,var(--band-warm) 12px 24px)}
+    .tag{position:absolute;left:12px;top:12px;padding:4px 9px;border:2px solid #202321;border-radius:6px;background:#fff9f0;color:#202321;font:500 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase}.badge{position:absolute;right:12px;top:12px;padding:4px 9px;border:2px solid #202321;border-radius:6px;background:#202321;color:#fff9f0;font:500 10px var(--mono);letter-spacing:.06em;transform:rotate(3deg)}
+    .card-body{display:flex;flex-direction:column;flex:1;padding:20px 20px 0}.card h3{margin:0 0 8px;font:800 24px/1.08 var(--display);letter-spacing:-.035em}.card-body>p{margin:0 0 16px;color:var(--text-2);font-size:14.5px}.card ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:7px;font-size:13.5px;color:var(--text-2)}.card li{display:flex;gap:8px}.card li:before{content:"✓";color:var(--good);font-weight:800}
+    .card-foot{margin:auto -20px 0;padding:14px 20px;border-top:2px solid var(--ink);background:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:10px}.price{font:800 28px var(--display);letter-spacing:-.04em}.price small{display:block;color:var(--muted);font:11px var(--mono);letter-spacing:0}.card-actions{display:flex;gap:8px}
+    .custom{background:var(--band-warm);border-block:2px solid var(--ink)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);border-radius:16px;background:var(--surface);box-shadow:6px 6px 0 var(--ink);overflow:hidden}.stat{padding:32px 30px;border-right:2px solid var(--ink)}.stat:last-child{border-right:0}.stat b{display:block;font:800 clamp(52px,6vw,84px)/1 var(--display);letter-spacing:-.06em;color:var(--orange-bright)}.stat span{display:block;margin-top:8px;color:var(--text-2);font-size:15px}
+    .cmp{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--surface);box-shadow:6px 6px 0 var(--ink)}.cmp-col{padding:28px}.cmp-col+.cmp-col{border-left:2px solid var(--ink);background:var(--paper)}.cmp-col h3{margin:0 0 4px;font:800 24px var(--display);letter-spacing:-.035em}.cmp-col>p{margin:0 0 18px;color:var(--muted);font-size:13.5px}.row{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:13px 0;border-top:2px solid var(--line)}.n{width:28px;height:28px;display:grid;place-items:center;border:2px solid currentColor;border-radius:50%;font:500 11px var(--mono)}.bad .n{background:var(--bad-bg);color:var(--bad)}.good .n{background:var(--good-bg);color:var(--good)}.row b{display:block;font-size:15px}.row span{display:block;margin-top:2px;color:var(--text-2);font:12.5px var(--mono)}
+    .how{background:var(--band-mint);border-block:2px solid var(--ink)}.tracks{display:grid;grid-template-columns:1fr 1fr;gap:24px}.track{padding:28px;border:2px solid var(--ink);border-radius:16px;background:var(--bg);box-shadow:5px 5px 0 var(--ink)}.track h3{margin:0 0 4px;font:800 28px var(--display);letter-spacing:-.04em}.track>p{margin:0 0 20px;color:var(--text-2);font-size:14.5px}.step{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:14px 0;border-top:2px solid var(--line)}.step-n{width:36px;height:36px;display:grid;place-items:center;border:2px solid #202321;border-radius:50%;background:var(--yellow);color:#202321;font:500 12px var(--mono)}.step b{display:block;font-size:16px}.step span{color:var(--text-2);font-size:14px}
+    .value-grid{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--surface);box-shadow:6px 6px 0 var(--ink)}.value{padding:26px;border-right:2px solid var(--ink)}.value:last-child{border-right:0}.value-mark{width:44px;height:44px;display:grid;place-items:center;margin-bottom:16px;border:2px solid #202321;border-radius:10px;background:var(--mint);color:#202321;font-size:20px;box-shadow:2px 2px 0 #202321}.value:nth-child(2) .value-mark{background:var(--yellow)}.value:nth-child(3) .value-mark{background:#f5b7a7}.value:nth-child(4) .value-mark{background:#d5d8ed}.value h3{margin:0 0 6px;font:800 20px var(--display);letter-spacing:-.025em}.value p{margin:0;color:var(--text-2);font-size:14px}
+    .usecase-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.usecase{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px;padding:12px 18px;border:2px solid var(--ink);border-radius:12px;background:var(--surface);text-align:left;font:700 16px var(--sans);box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}.usecase:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}.usecase span:last-child{color:var(--orange-bright);font:700 22px var(--mono)}.recs{margin-top:18px;padding:22px;border:2px solid var(--ink);border-radius:14px;background:var(--surface);box-shadow:5px 5px 0 var(--ink)}.recs h3{margin:0 0 4px;font:800 22px var(--display);letter-spacing:-.03em}.recs p{margin:0 0 14px;color:var(--muted);font-size:13px}.rec-list{display:flex;flex-wrap:wrap;gap:10px}
+    .faq-list{max-width:880px;margin:0 auto;border-top:2px solid var(--ink)}.faq-list details{padding:20px 0;border-bottom:2px solid var(--ink)}.faq-list summary{cursor:pointer;list-style:none;font:800 21px var(--display);letter-spacing:-.025em}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";float:right;font:500 24px var(--mono)}.faq-list details[open] summary:after{content:"−"}.faq-list p{max-width:700px;margin:12px 36px 0 0;color:var(--text-2)}
+    .final-cta{padding:60px 40px;border:2px solid var(--ink);border-radius:20px;background:var(--yellow);color:#202321;text-align:center;box-shadow:8px 8px 0 var(--ink);background-image:linear-gradient(rgba(32,35,33,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(32,35,33,.08) 1px,transparent 1px);background-size:40px 40px}.final-cta p{max-width:560px;margin:16px auto 28px;font-size:18px}.final-cta .actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.final-cta .btn{border-color:#202321;color:#202321;box-shadow:3px 3px 0 #202321}.final-cta .btn:hover{box-shadow:5px 5px 0 #202321}.final-cta .btn:active{box-shadow:0 0 0 #202321}.final-cta .btn.primary{background:#202321;color:#fff9f0}
+    .footer{padding:48px 0 60px;border-top:2px solid var(--ink)}.footer-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:26px;border-bottom:2px solid var(--line)}.footer-brand{max-width:340px}.footer-brand p{color:var(--text-2)}.footer-links{display:flex;flex-wrap:wrap;gap:12px 22px;align-content:start}.footer-links a{font-size:14px;font-weight:600}.footer-bottom{display:flex;justify-content:space-between;gap:16px;padding-top:16px;color:var(--muted);font:12px var(--mono)}
+    /* dialogs */
+    dialog{color:var(--ink)}dialog::backdrop{background:rgba(10,14,11,.6)}.dlg{width:min(600px,calc(100% - 28px));max-height:90dvh;padding:0;border:2px solid var(--ink);border-radius:16px;background:var(--bg);box-shadow:8px 8px 0 var(--ink);overflow:auto}.dlg-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--yellow);color:#202321;z-index:1}.dlg-head .icon-btn{color:#202321;background:#fff9f0;border-color:#202321;box-shadow:2px 2px 0 #202321}.dlg-head p{margin:0;font:500 11px var(--mono);letter-spacing:.06em}.dlg-head h2{margin:3px 0 0;font:800 26px var(--display);letter-spacing:-.04em}
+    .dlg-body{padding:22px}.dlg-body h2{margin:6px 0 8px;font:800 36px/1.03 var(--display);letter-spacing:-.045em}.dlg-body>p{color:var(--text-2)}.meta{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 18px}.meta span{padding:3px 10px;border:2px solid var(--ink);border-radius:6px;background:var(--surface);font:500 11px var(--mono)}.block{padding:14px 0;border-top:2px solid var(--line)}.block h3{margin:0 0 4px;font:800 17px var(--display)}.block p,.block ul{margin:0;color:var(--text-2)}.block ul{padding-left:20px}.dlg-actions{display:flex;gap:12px;margin-top:20px}.dlg-actions .btn{flex:1}
+    .form{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:20px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-weight:700;font-size:13px}.field input,.field textarea,.field select{width:100%;min-height:46px;padding:10px 12px;border:2px solid var(--ink);border-radius:8px;background:var(--surface)}.field textarea{min-height:100px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{outline:3px solid var(--orange-bright);outline-offset:1px}.hp{position:absolute;left:-9999px;opacity:0;height:0}.form-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}.form-status{grid-column:1/-1;min-height:22px;margin:0;color:var(--text-2);font-size:13px}.form-status.ok{color:var(--good)}.form-status.err{color:var(--bad)}.note{padding:11px 14px;border:2px solid var(--ink);border-radius:8px;background:var(--note-bg);color:var(--text-2);font-size:12.5px}
+    .ok-body{padding:34px 26px;text-align:center}.ok-body .mark{width:60px;height:60px;margin:0 auto 14px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;background:var(--mint);color:#202321;font-size:28px;box-shadow:3px 3px 0 var(--ink)}.ok-body h2{margin:0 0 8px;font:800 30px var(--display);letter-spacing:-.04em}.ok-body p{margin:0 0 22px;color:var(--text-2)}
+    .toast{position:fixed;left:50%;bottom:24px;z-index:40;transform:translate(-50%,20px);opacity:0;pointer-events:none;padding:12px 18px;border:2px solid var(--ink);border-radius:10px;background:var(--yellow);color:#202321;font-weight:700;font-size:14px;box-shadow:3px 3px 0 var(--ink);transition:opacity .2s,transform .2s}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:960px){.hero{grid-template-columns:1fr;gap:44px;padding:56px 0 76px}.grid{grid-template-columns:1fr 1fr}.value-grid{grid-template-columns:1fr 1fr}.value:nth-child(2){border-right:0}.value:nth-child(-n+2){border-bottom:2px solid var(--ink)}.links{gap:16px}.sh-circle,.sh-square{display:none}}
+    @media(max-width:700px){.wrap{width:calc(100% - 28px)}.nav-inner{height:62px}.menu-trigger{display:inline-grid}.nav-actions .btn{display:none}.links{position:absolute;top:60px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:6px 18px 14px;border-bottom:2px solid var(--ink);background:var(--bg)}.links.open{display:flex}.links a{min-height:48px;display:flex;align-items:center;border-bottom:2px solid var(--line-2);font-size:16px}.section{padding:60px 0}.section-head{display:block;margin-bottom:30px}.section-head p{margin-top:10px}.grid,.tracks,.usecase-list{grid-template-columns:1fr}.cmp{grid-template-columns:1fr}.cmp-col+.cmp-col{border-left:0;border-top:2px solid var(--ink)}.win-body{grid-template-columns:1fr}.pane+.pane{border-left:0;border-top:2px solid var(--ink)}.value-grid{grid-template-columns:1fr}.value{border-right:0;border-bottom:2px solid var(--ink)}.value:last-child{border-bottom:0}.stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:2px solid var(--ink)}.stat:last-child{border-bottom:0}.hero-actions .btn{flex:1}.sh-star{width:64px;height:64px;right:-8px;bottom:12px}.final-cta{padding:38px 20px}.footer-top,.footer-bottom{flex-direction:column}.form{grid-template-columns:1fr;padding:16px}.field.full,.form-actions,.form-status{grid-column:auto}.dlg-actions{flex-direction:column}.dlg-body h2{font-size:30px}.cover{height:148px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-track{animation:none}*,*::before,*::after{transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-cloche" viewBox="0 0 24 24"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 9V7M10 7h4"/></symbol>
+    <symbol id="i-plate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M6 3v7M4 3v5a2 2 0 0 0 4 0V3M6 10v11M17 21V3c-2.2 1.6-3 4-3 8h3"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner wrap">
+      <a class="wordmark" href="#top" aria-label="GTM Alc home">GTM <i>ALC</i></a>
+      <nav class="links" id="main-nav" aria-label="Main navigation">
+        <a href="#solutions">Solutions</a><a href="#custom">Custom</a><a href="#how">How it works</a><a href="#why">Why à la carte</a><a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme"><svg class="ic sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="ic moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+        <button class="btn small ghost" type="button" data-open-inquiry>Request custom</button>
+        <a class="btn small primary" href="#solutions">Browse solutions</a>
+        <button class="icon-btn menu-trigger" type="button" aria-controls="main-nav" aria-expanded="false" data-menu>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero-bg" id="top">
+      <div class="shape sh-circle" aria-hidden="true"></div>
+      <div class="shape sh-square" aria-hidden="true"></div>
+      <svg class="shape sh-star" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,4.0 60.8,16.7 77.0,12.8 78.3,29.4 93.7,35.8 85.0,50.0 93.7,64.2 78.3,70.6 77.0,87.2 60.8,83.3 50.0,96.0 39.2,83.3 23.0,87.2 21.7,70.6 6.3,64.2 15.0,50.0 6.3,35.8 21.7,29.4 23.0,12.8 39.2,16.7" fill="#f7cb67" stroke="#202321" stroke-width="3" stroke-linejoin="round"/></svg>
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">The à la carte GTM kitchen</p>
+          <h1 id="hero-title">Your GTM stack.<br><em>Ordered your way.</em></h1>
+          <p class="lead">No set menu, no tasting-course markup. Buy a ready-made GTM solution in one click, or tell us what you need and we'll cook it up custom.</p>
+          <div class="hero-actions"><a class="btn primary" href="#solutions" data-event="click_primary_cta">Browse solutions <span aria-hidden="true">↓</span></a><button class="btn" type="button" data-open-inquiry>Request a custom build</button></div>
+          <div class="hero-meta"><span>Pay on this page</span><span>No bundles</span><span>Custom on request</span></div>
+        </div>
+        <div class="win" aria-label="Illustrative before and after example">
+          <div class="win-bar"><i></i><i></i><i></i><span>gtm-alc / lead-routing.run</span></div>
+          <div class="win-body">
+            <div class="pane"><h3>Before</h3><pre><span class="x">{</span>
+ name: <span class="s">"j. smith"</span>,
+ company: <span class="x">null</span>,
+ source: <span class="x">""</span>,
+ owner: <span class="x">unassigned</span>,
+ stage: <span class="x">???</span>
+<span class="x">}</span></pre></div>
+            <div class="pane"><h3>After</h3><pre>{
+ <span class="k">name</span>: <span class="m">"Jordan Smith"</span>,
+ <span class="k">company</span>: <span class="m">"Acme Co."</span>,
+ <span class="k">source</span>: <span class="m">"inbound/demo"</span>,
+ <span class="k">owner</span>: <span class="m">"AE · West"</span>,
+ <span class="k">stage</span>: <span class="m">"MQL → routed"</span>
+}</pre></div>
+          </div>
+          <div class="win-foot"><span class="chip">enrich</span><span class="chip">dedupe</span><span class="chip">route</span><span class="chip">report</span><span class="chip" style="margin-left:auto">illustrative</span></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="ticker" aria-label="Works with the tools you already use">
+      <div class="ticker-track" aria-hidden="true" id="ticker"></div>
+    </div>
+
+    <section class="section wrap" id="solutions" aria-labelledby="solutions-title">
+      <div class="section-head"><div><p class="eyebrow">Ready-made · Buy now</p><h2 id="solutions-title">Order a solution. Pay. Done.</h2></div><p>Fixed scope, fixed price. Check out right here — you never leave the page.</p></div>
+      <div class="filters" id="filters" aria-label="Filter solutions by category"></div>
+      <div class="grid" id="fixed-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section custom" id="custom" aria-labelledby="custom-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">Off the menu · Custom</p><h2 id="custom-title">Need something that isn't listed?</h2></div><p>Custom work starts with a short inquiry. We reply with scope and a quote — no checkout until we agree.</p></div>
+        <div class="grid" id="custom-grid"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-label="At a glance">
+      <div class="stats">
+        <div class="stat"><b id="stat-fixed">0</b><span>ready-made solutions you can buy today</span></div>
+        <div class="stat"><b>0</b><span>forced bundles or set menus</span></div>
+        <div class="stat"><b>1</b><span>page. Checkout opens right here, never elsewhere.</span></div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="cmp-title">
+      <div class="section-head"><div><p class="eyebrow">Why it matters</p><h2 id="cmp-title">Same CRM. Very different results.</h2></div><p>Small GTM data errors compound. Focused fixes keep every handoff clean. Illustrative example.</p></div>
+      <div class="cmp">
+        <div class="cmp-col bad"><h3>Typical setup</h3><p>Fields drift, owners go missing, reports disagree.</p>
+          <div class="row"><span class="n">1</span><div><b>Leads arrive without context.</b><span>company: null</span></div></div>
+          <div class="row"><span class="n">2</span><div><b>Duplicates split one buyer in two.</b><span>j.smith@ · jsmith@</span></div></div>
+          <div class="row"><span class="n">3</span><div><b>Nobody owns the follow-up.</b><span>owner: unassigned</span></div></div>
+          <div class="row"><span class="n">4</span><div><b>Reports can't be trusted.</b><span>pipeline: ¯\_(ツ)_/¯</span></div></div>
+        </div>
+        <div class="cmp-col good"><h3>With GTM Alc</h3><p>Each dish fixes one problem, and they plug together.</p>
+          <div class="row"><span class="n">1</span><div><b>Records enriched on arrival.</b><span>company: "Acme Co."</span></div></div>
+          <div class="row"><span class="n">2</span><div><b>One clean record per buyer.</b><span>dedupe: merged</span></div></div>
+          <div class="row"><span class="n">3</span><div><b>Routed to the right owner.</b><span>owner: "AE · West"</span></div></div>
+          <div class="row"><span class="n">4</span><div><b>Reporting you can act on.</b><span>pipeline: visible</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="wrap"><div class="section-head"><div><p class="eyebrow">Two ways to order</p><h2 id="how-title">Pick your track.</h2></div></div>
+        <div class="tracks">
+          <article class="track"><h3>Ready-made</h3><p>For well-defined problems with a fixed scope and price.</p>
+            <div class="step"><span class="step-n">01</span><div><b>Choose a solution</b><span>Read the details, pick what fits.</span></div></div>
+            <div class="step"><span class="step-n">02</span><div><b>Pay on this page</b><span>Secure checkout opens right here.</span></div></div>
+            <div class="step"><span class="step-n">03</span><div><b>Get started</b><span>Receipt and next steps land in your inbox.</span></div></div>
+          </article>
+          <article class="track"><h3>Custom</h3><p>For anything unique to your GTM stack.</p>
+            <div class="step"><span class="step-n">01</span><div><b>Send an inquiry</b><span>Tell us what's off and what you use.</span></div></div>
+            <div class="step"><span class="step-n">02</span><div><b>Scope together</b><span>We reply with questions and a proposal.</span></div></div>
+            <div class="step"><span class="step-n">03</span><div><b>Agree and build</b><span>Pay only once scope and price are agreed.</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="why" aria-labelledby="why-title">
+      <div class="section-head"><div><p class="eyebrow">Why order à la carte</p><h2 id="why-title">Less bloat. More GTM.</h2></div><p>Pick a focused dish for the work in front of you, then keep ordering as you grow.</p></div>
+      <div class="value-grid">
+        <article class="value"><span class="value-mark" aria-hidden="true"><svg class="ic"><use href="#i-ticket"/></svg></span><h3>No set menu</h3><p>No unnecessary bundles. Only what you need.</p></article>
+        <article class="value"><span class="value-mark" aria-hidden="true"><svg class="ic"><use href="#i-cloche"/></svg></span><h3>Built for real problems</h3><p>Every dish is shaped around a practical GTM challenge.</p></article>
+        <article class="value"><span class="value-mark" aria-hidden="true"><svg class="ic"><use href="#i-plate"/></svg></span><h3>Start small</h3><p>Begin with one plate and add more as your appetite grows.</p></article>
+        <article class="value"><span class="value-mark" aria-hidden="true"><svg class="ic"><use href="#i-utensils"/></svg></span><h3>Bring your own tools</h3><p>Keep your existing stack. Dishes pair with your setup.</p></article>
+      </div>
+    </section>
+
+    <section class="section custom" id="use-cases" aria-labelledby="usecases-title">
+      <div class="wrap"><div class="section-head"><div><p class="eyebrow">Not sure what to order?</p><h2 id="usecases-title">What's bothering your stack?</h2></div><p>Pick the closest match and we'll suggest a dish. Pairings are illustrative.</p></div>
+        <div class="usecase-list" id="usecase-list"></div>
+        <div id="recommendations" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="faq" aria-labelledby="faq-title">
+      <div class="section-head"><div><p class="eyebrow">Ask the waiter</p><h2 id="faq-title">FAQ</h2></div><p>A few things to know before you order.</p></div>
+      <div class="faq-list">
+        <details><summary>What exactly is GTM Alc?</summary><p>GTM Alc is a modular GTM solutions brand. Instead of a full platform subscription, you order specific solutions, à la carte.</p></details>
+        <details><summary>What's the difference between ready-made and custom?</summary><p>Ready-made solutions have a fixed scope and price, so you can buy them instantly. Custom work starts with an inquiry, and we agree on scope and price before any payment.</p></details>
+        <details><summary>Do I leave this site to pay?</summary><p>No. Checkout opens as a secure window on top of this page. Payments are handled by our merchant of record.</p></details>
+        <details><summary>Who is the seller and who handles tax?</summary><p>Ready-made purchases are processed through a merchant of record, which handles payment processing, sales tax and VAT and issues your receipt.</p></details>
+        <details><summary>Will it work with my existing stack?</summary><p>The goal is dishes that pair with your tools. Confirm compatibility for each solution by sending an inquiry before you buy.</p></details>
+        <details><summary>Who is this for?</summary><p>B2B SaaS founders, GTM leaders, RevOps teams and GTM Engineers.</p></details>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="final-title">
+      <div class="final-cta"><p class="eyebrow" style="background:#fff9f0;color:#873019">Your table is ready</p><h2 id="final-title">Your GTM. Your order. Your growth.</h2><p>Stop paying for a full buffet you'll never finish. Order the dishes that move your GTM forward.</p><div class="actions"><a class="btn primary" href="#solutions" data-event="click_primary_cta">Browse solutions</a><button class="btn" type="button" data-open-inquiry>Request a custom build</button></div></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="footer-top"><div class="footer-brand"><a class="wordmark" href="#top">GTM <i>ALC</i></a><p>Good GTM is a choice. Order yours.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="#solutions">Solutions</a><a href="#custom">Custom</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#" data-open-inquiry>Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a></nav></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> GTM Alc</span><span>Order Your GTM. Get Growing.</span></div>
+  </footer>
+
+  <dialog class="dlg" id="detail-dialog" aria-labelledby="detail-name"><div class="dlg-head"><p>DETAILS / GTM ALC</p><button class="icon-btn" type="button" aria-label="Close details" data-close-dialog>×</button></div><div class="dlg-body" id="detail-content"></div></dialog>
+
+  <dialog class="dlg" id="inquiry-dialog" aria-labelledby="inquiry-title"><div class="dlg-head"><div><p>CUSTOM REQUEST</p><h2 id="inquiry-title">Tell us what you need</h2></div><button class="icon-btn" type="button" aria-label="Close inquiry" data-close-dialog>×</button></div>
+    <form class="form" id="inquiry-form" novalidate>
+      <p class="note field full" id="inquiry-note" hidden></p>
+      <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization" required></div>
+      <div class="field"><label for="f-role">Role <span class="mono" style="font-weight:400;color:var(--muted)">(optional)</span></label><input id="f-role" name="role" autocomplete="organization-title"></div>
+      <div class="field full"><label for="f-topic">What do you need?</label><select id="f-topic" name="topic"></select></div>
+      <div class="field full"><label for="f-message">Tell us about your stack and the problem</label><textarea id="f-message" name="message" required></textarea></div>
+      <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-actions"><button class="btn primary" type="submit">Send inquiry</button></div>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <dialog class="dlg" id="ok-dialog" aria-labelledby="ok-title"><div class="ok-body"><div class="mark" aria-hidden="true">✓</div><h2 id="ok-title">Payment received</h2><p id="ok-text">Thank you! A receipt and next steps are on their way to your inbox.</p><button class="btn primary" type="button" data-close-dialog>Back to the menu</button></div></dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* ============================ CONFIG ============================
+       1) CHECKOUT — one checkout link per fixed product from your MoR dashboard
+          (Polar: Products → product → "Checkout link"). Paste each into `checkoutUrl`.
+          Leave "" while testing: the Buy button falls back to the inquiry form.
+       2) INQUIRY — Web3Forms (free). Get an access key at web3forms.com using the email
+          where you want to receive inquiries, then paste it into accessKey.
+       3) Prices/copy below are ILLUSTRATIVE placeholders. Replace with your real offers.
+    ================================================================= */
+    const APP_CONFIG = {
+      checkout: { provider: "polar", theme: "light" },
+      inquiry: { endpoint: "https://api.web3forms.com/submit", accessKey: "", subject: "New GTM Alc inquiry" }
+    };
+
+    const PRODUCTS = [
+      {id:"lead-enrichment",type:"fixed",category:"Data",name:"Lead Enrichment",price:"$490",priceNote:"one-time",checkoutUrl:"",featured:true,shortDescription:"Enrich your prospect data so every record has context.",description:"A fixed-scope setup that adds firmographic and contact context to your prospect records.",problemSolved:"Prospect data is missing useful context.",includes:["Enrichment fields mapped to your CRM","Rules for what gets enriched and when","Handover notes for your team"],idealFor:["GTM teams","RevOps"],tags:["Data","Prospecting"],recommendedWith:["lead-routing"],useCases:["clean-data","better-enrichment"]},
+      {id:"crm-cleanup",type:"fixed",category:"Data",name:"CRM Cleanup",price:"$690",priceNote:"one-time",checkoutUrl:"",featured:false,shortDescription:"Dedupe, standardize and tidy your CRM records.",description:"A focused cleanup of duplicate, inconsistent or incomplete CRM data.",problemSolved:"CRM records are inconsistent or hard to maintain.",includes:["Duplicate review and merge plan","Field and value standardization","Simple hygiene rules going forward"],idealFor:["RevOps","GTM Operations"],tags:["CRM","Operations"],recommendedWith:["gtm-reporting"],useCases:["clean-data"]},
+      {id:"lead-routing",type:"fixed",category:"Automation",name:"Lead Routing",price:"$590",priceNote:"one-time",checkoutUrl:"",featured:true,shortDescription:"Route every lead to the right owner, automatically.",description:"A routing workflow that assigns inbound and qualified leads through your GTM process.",problemSolved:"Leads aren't routed through the intended process.",includes:["Routing rules mapped with you","Owner assignment and handoff logic","Test run on sample leads"],idealFor:["GTM Leaders","RevOps"],tags:["Routing","Automation"],recommendedWith:["inbound-capture"],useCases:["routing"]},
+      {id:"inbound-capture",type:"fixed",category:"Automation",name:"Inbound Capture",price:"$390",priceNote:"one-time",checkoutUrl:"",featured:false,shortDescription:"Capture inbound interest and follow up consistently.",description:"A clean capture flow that moves inbound signals into your GTM process.",problemSolved:"Inbound interest is hard to capture or follow up on.",includes:["Capture flow review","Form-to-CRM mapping","Clear next step for every inquiry"],idealFor:["B2B SaaS Founders","Marketing Teams"],tags:["Inbound","Capture"],recommendedWith:["lead-routing"],useCases:["routing"]},
+      {id:"workflow-automation",type:"fixed",category:"Automation",name:"Workflow Automation",price:"$790",priceNote:"one-time",checkoutUrl:"",featured:true,shortDescription:"Remove one repetitive GTM task for good.",description:"Automate one specific repeated task in your GTM operations, end to end.",problemSolved:"Too much manual work across GTM operations.",includes:["One workflow scoped and automated","Error handling and alerts","Documentation for your team"],idealFor:["GTM Engineers","RevOps"],tags:["Automation","Workflow"],recommendedWith:["crm-cleanup"],useCases:["manual-work"]},
+      {id:"gtm-reporting",type:"fixed",category:"Analytics",name:"GTM Reporting",price:"$590",priceNote:"one-time",checkoutUrl:"",featured:false,shortDescription:"A clear view of the GTM metrics that matter.",description:"Bring your selected GTM reporting needs into focus with a clean, trusted report set.",problemSolved:"There's limited visibility into GTM performance.",includes:["Questions your reports must answer","Core metrics defined and built","Walkthrough of how to read them"],idealFor:["GTM Leaders","Founders","RevOps"],tags:["Analytics","Reporting"],recommendedWith:["crm-cleanup"],useCases:["performance"]},
+      {id:"custom-build",type:"custom",category:"Custom",name:"Custom GTM Build",shortDescription:"A bespoke workflow, integration or system for your stack.",description:"Something specific to how you go to market. We scope it together before any work starts.",problemSolved:"Your needs don't fit a ready-made dish.",includes:["Discovery call","Written scope and quote","Build and handover"],idealFor:["Founders","GTM Leaders"],tags:["Custom"],useCases:[]},
+      {id:"custom-audit",type:"custom",category:"Custom",name:"GTM Stack Audit",shortDescription:"A clear map of what to fix first in your GTM stack.",description:"A review of your tools, data and handoffs, with a prioritized plan.",problemSolved:"You know something's off but not where to start.",includes:["Stack and workflow review","Prioritized fix list","Recommended dishes from the menu"],idealFor:["RevOps","Founders"],tags:["Audit","Strategy"],useCases:[]},
+      {id:"custom-migration",type:"custom",category:"Custom",name:"CRM Migration & Setup",shortDescription:"Move to, or properly set up, your CRM.",description:"Plan and run a migration or fresh setup with the right structure from day one.",problemSolved:"Your CRM structure doesn't match how you sell.",includes:["Data model design","Migration plan and execution","Team handover"],idealFor:["B2B SaaS Founders","RevOps"],tags:["CRM","Migration"],useCases:[]}
+    ];
+    const USE_CASES=[{id:"clean-data",text:"Our CRM data is a mess."},{id:"better-enrichment",text:"We need better lead enrichment."},{id:"routing",text:"Our inbound leads aren't routed properly."},{id:"manual-work",text:"Too much manual work across GTM operations."},{id:"performance",text:"We have no visibility into our GTM performance."}];
+    const TICKER=["CRM","Marketing automation","Lead enrichment","Sales engagement","Data warehouse","Reporting & BI","Forms & scheduling","Workflow automation"];
+
+    const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+    const fixed=()=>PRODUCTS.filter(p=>p.type==="fixed"),custom=()=>PRODUCTS.filter(p=>p.type==="custom");
+    const byId=id=>PRODUCTS.find(p=>p.id===id);
+    const track=(event,payload={})=>{try{window.dataLayer?.push({event,...payload})}catch{}};
+    const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+    let activeFilter="All";
+    function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove("show"),3200)}
+
+    /* Theme */
+    function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem("gtm-alc-theme",t)}catch{}$("[data-theme-toggle]").setAttribute("aria-label",t==="dark"?"Switch to light theme":"Switch to dark theme");$('meta[name="theme-color"]').setAttribute("content",t==="dark"?"#151816":"#fff9f0")}
+    $("[data-theme-toggle]").addEventListener("click",()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
+    setTheme(document.documentElement.dataset.theme||"light");
+
+    /* Ticker (duplicated for seamless loop) */
+    $("#ticker").replaceChildren(...[...TICKER,...TICKER].map(t=>el("span",null,t)));
+
+    /* Fixed solutions */
+    function renderFilters(){const cats=["All",...new Set(fixed().map(p=>p.category))];const root=$("#filters");root.replaceChildren(...cats.map(c=>{const b=el("button","filter",c);b.type="button";b.setAttribute("aria-pressed",String(activeFilter===c));b.addEventListener("click",()=>{activeFilter=c;renderFilters();renderFixed();track("filter_category",{category:c})});return b}))}
+    const COVER=["#f3b27f","#c8e7d5","#f7cb67","#f5b7a7","#d5d8ed","#b7dfcc"];
+    const SVG=(b)=>`<svg viewBox="0 0 160 100" fill="none" stroke="#202321" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${b}</svg>`;
+    const ART={
+      "lead-enrichment":SVG('<rect x="38" y="48" width="70" height="34" rx="6" fill="#fff"/><rect x="46" y="33" width="70" height="34" rx="6" fill="#c8e7d5"/><rect x="54" y="18" width="70" height="34" rx="6" fill="#f7cb67"/><path d="M130 12l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#f56b45"/>'),
+      "crm-cleanup":SVG('<rect x="30" y="14" width="100" height="72" rx="8" fill="#fff"/><path d="M30 38h100M30 62h100"/><path d="M42 26l4 4 8-9M42 50l4 4 8-9M42 74l4 4 8-9"/><path d="M72 26h46M72 50h46M72 74h30" stroke-width="4"/><circle cx="130" cy="14" r="9" fill="#f7cb67"/>'),
+      "lead-routing":SVG('<circle cx="34" cy="50" r="15" fill="#f7cb67"/><path d="M49 50h22c10 0 12-24 26-24h9M71 50c10 0 12 24 26 24h9"/><circle cx="118" cy="26" r="11" fill="#c8e7d5"/><circle cx="118" cy="74" r="11" fill="#fff"/><path d="M114 26l3 3 5-6"/>'),
+      "inbound-capture":SVG('<path d="M32 28h96L92 62v22l-24-10V62z" fill="#fff9f0"/><circle cx="54" cy="14" r="5" fill="#f7cb67"/><circle cx="82" cy="10" r="5" fill="#c8e7d5"/><circle cx="108" cy="15" r="5" fill="#f56b45"/>'),
+      "workflow-automation":SVG('<circle cx="80" cy="50" r="19" fill="#fff"/><circle cx="80" cy="50" r="6" fill="#f7cb67"/><path d="M80 23v8M80 69v8M53 50h8M99 50h8M61 31l6 6M93 63l6 6M99 31l-6 6M67 63l-6 6"/><rect x="20" y="64" width="20" height="20" rx="4" fill="#c8e7d5"/><rect x="120" y="16" width="20" height="20" rx="4" fill="#f5b7a7"/>'),
+      "gtm-reporting":SVG('<rect x="30" y="54" width="20" height="32" rx="3" fill="#c8e7d5"/><rect x="60" y="36" width="20" height="50" rx="3" fill="#f7cb67"/><rect x="90" y="20" width="20" height="66" rx="3" fill="#f56b45"/><path d="M22 90h112"/><path d="M118 30l8-9 8 9"/>'),
+      "custom-build":SVG('<rect x="30" y="20" width="100" height="62" rx="10" fill="#fff" stroke-dasharray="7 6"/><path d="M80 36v30M65 51h30" stroke-width="5"/><circle cx="132" cy="18" r="9" fill="#f7cb67"/>'),
+      "custom-audit":SVG('<circle cx="70" cy="44" r="25" fill="#fff"/><path d="M89 63l27 27" stroke-width="7"/><path d="M58 44l8 8 14-16"/><circle cx="120" cy="20" r="8" fill="#f7cb67"/>'),
+      "custom-migration":SVG('<rect x="16" y="28" width="48" height="46" rx="8" fill="#fff"/><rect x="96" y="28" width="48" height="46" rx="8" fill="#c8e7d5"/><path d="M72 51h16M82 43l8 8-8 8"/><path d="M26 42h28M26 54h20M106 42h28M106 54h20"/>')
+    };
+    function productCard(p){
+      const card=el("article","card");
+      const cover=el("div","cover"+(p.type==="custom"?" stripes":""));
+      if(p.type==="fixed")cover.style.background=COVER[PRODUCTS.indexOf(p)%COVER.length];
+      cover.innerHTML=ART[p.id]||"";
+      cover.append(el("span","tag",p.category));
+      if(p.featured)cover.append(el("span","badge","POPULAR"));
+      card.append(cover);
+      const body=el("div","card-body");
+      body.append(el("h3",null,p.name),el("p",null,p.shortDescription));
+      const ul=el("ul");(p.includes||[]).slice(0,3).forEach(i=>ul.append(el("li",null,i)));body.append(ul);
+      const foot=el("div","card-foot");
+      const acts=el("div","card-actions");
+      const d=el("button","btn small ghost","Details");d.type="button";d.addEventListener("click",()=>openDetail(p));
+      if(p.type==="fixed"){
+        const pr=el("div","price",p.price||"");pr.append(el("small",null,p.priceNote||""));foot.append(pr);
+        const b=el("button","btn small primary",p.checkoutUrl?"Buy now":"Ask about this");b.type="button";b.addEventListener("click",()=>buy(p));
+        acts.append(d,b);
+      }else{
+        const pr=el("div","price");const sm=el("small",null,"Quote on request");sm.style.margin="0";pr.append(sm);foot.append(pr);
+        const b=el("button","btn small primary","Request quote");b.type="button";b.addEventListener("click",()=>openInquiry(p.id));
+        acts.append(d,b);
+      }
+      foot.append(acts);body.append(foot);card.append(body);return card;
+    }
+    function renderFixed(){$("#fixed-grid").replaceChildren(...fixed().filter(p=>activeFilter==="All"||p.category===activeFilter).map(productCard))}
+    function renderCustom(){$("#custom-grid").replaceChildren(...custom().map(productCard))}
+
+    /* Details dialog */
+    function openDetail(p){
+      const root=$("#detail-content");root.replaceChildren();
+      root.append(el("p","eyebrow",`${p.type==="fixed"?"Ready-made":"Custom"} · ${p.category}`),el("h2",null,p.name),el("p",null,p.description));
+      root.lastChild.previousSibling.id="detail-name";
+      const meta=el("div","meta");p.tags.forEach(t=>meta.append(el("span",null,t)));if(p.type==="fixed"&&p.price)meta.append(el("span",null,`${p.price} ${p.priceNote||""}`.trim()));root.append(meta);
+      const block=(title,node)=>{const b=el("section","block");b.append(el("h3",null,title),node);root.append(b)};
+      block("The problem it solves",el("p",null,p.problemSolved));
+      const ul=el("ul");p.includes.forEach(i=>ul.append(el("li",null,i)));block(p.type==="fixed"?"What's included":"How it works",ul);
+      block("Good fit for",el("p",null,p.idealFor.join(" · ")));
+      const acts=el("div","dlg-actions");
+      const main=el("button","btn primary",p.type==="fixed"?(p.checkoutUrl?`Buy now · ${p.price}`:"Ask about this"):"Request quote");main.type="button";
+      main.addEventListener("click",()=>{$("#detail-dialog").close();p.type==="fixed"?buy(p):openInquiry(p.id)});
+      const close=el("button","btn","Close");close.type="button";close.addEventListener("click",()=>$("#detail-dialog").close());
+      acts.append(main,close);root.append(acts);
+      $("#detail-dialog").showModal();track("view_product",{product_id:p.id});
+    }
+
+    /* Checkout — adapter. Only this function talks to the MoR; swap providers here. */
+    async function buy(p){
+      track("begin_checkout",{product_id:p.id});
+      if(!p.checkoutUrl){openInquiry(p.id,"Checkout isn't live for this item yet — send us a note and we'll get you set up.");return}
+      const cfg=APP_CONFIG.checkout;
+      if(cfg.provider==="polar"){
+        const E=window.Polar?.EmbedCheckout||window.PolarEmbedCheckout;
+        if(!E){toast("Checkout is still loading — please try again in a moment.");return}
+        try{
+          const checkout=await E.create(p.checkoutUrl,cfg.theme==="dark"||document.documentElement.dataset.theme==="dark"?"dark":"light");
+          /* preventDefault() stops Polar from redirecting to successURL, so the buyer stays on this page. */
+          checkout.addEventListener("success",ev=>{ev.preventDefault();track("purchase",{product_id:p.id});$("#ok-text").textContent=`Thanks for ordering ${p.name}! A receipt and next steps are on their way to your inbox.`;$("#ok-dialog").showModal()});
+        }catch{toast("Couldn't open checkout. Please try again or send an inquiry.")}
+        return;
+      }
+      /* Other providers (e.g. Dodo / Paddle overlays) would be added here as another branch. */
+      toast("Checkout provider isn't configured.");
+    }
+
+    /* Inquiry */
+    function fillTopics(selectedId){const s=$("#f-topic");s.replaceChildren();[...custom(),...fixed(),{id:"other",name:"Something else"}].forEach(p=>{const o=el("option",null,p.name);o.value=p.id;s.append(o)});s.value=selectedId&&[...s.options].some(o=>o.value===selectedId)?selectedId:custom()[0].id}
+    function openInquiry(topicId,note){fillTopics(topicId);const n=$("#inquiry-note");if(note){n.textContent=note;n.hidden=false}else n.hidden=true;$("#form-status").textContent="";$("#form-status").className="form-status";$("#inquiry-dialog").showModal();track("start_inquiry",{topic:topicId||null})}
+    $("#inquiry-form").addEventListener("submit",async e=>{
+      e.preventDefault();const form=e.currentTarget,status=$("#form-status");
+      if(!form.checkValidity()){form.reportValidity();return}
+      const data=Object.fromEntries(new FormData(form));if(data.botcheck)return;
+      const topic=byId(data.topic)?.name||data.topic;
+      const payload={access_key:APP_CONFIG.inquiry.accessKey,subject:`${APP_CONFIG.inquiry.subject}: ${topic}`,from_name:"GTM Alc website",name:data.name,email:data.email,company:data.company,role:data.role||"Not provided",topic,message:data.message,botcheck:""};
+      if(!APP_CONFIG.inquiry.accessKey){
+        const text=`GTM Alc inquiry\nName: ${data.name}\nEmail: ${data.email}\nCompany: ${data.company}\nRole: ${payload.role}\nTopic: ${topic}\nMessage: ${data.message}`;
+        try{await navigator.clipboard.writeText(text);status.textContent="Form isn't connected to email yet (add your Web3Forms key). Details copied instead — nothing was sent.";}catch{status.textContent="Form isn't connected to email yet. Nothing was sent."}
+        status.className="form-status err";return;
+      }
+      const btn=$("[type=submit]",form);btn.disabled=true;status.className="form-status";status.textContent="Sending…";
+      try{
+        const r=await fetch(APP_CONFIG.inquiry.endpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)});
+        const j=await r.json().catch(()=>({}));if(!r.ok||j.success===false)throw new Error(j.message||"Request failed");
+        status.className="form-status ok";status.textContent="Thanks! We got your inquiry and will reply by email soon.";form.reset();track("submit_inquiry",{topic});
+        setTimeout(()=>$("#inquiry-dialog").close(),1800);
+      }catch{status.className="form-status err";status.textContent="We couldn't send that. Please try again in a moment."}
+      finally{btn.disabled=false}
+    });
+
+    /* Use cases */
+    function renderUseCases(){$("#usecase-list").replaceChildren(...USE_CASES.map(u=>{const b=el("button","usecase");b.type="button";b.append(el("span",null,u.text),el("span",null,"+"));b.querySelector("span:last-child").setAttribute("aria-hidden","true");b.addEventListener("click",()=>showRecs(u));return b}))}
+    function showRecs(u){
+      const items=fixed().filter(p=>p.useCases.includes(u.id));const root=$("#recommendations");root.replaceChildren();
+      const box=el("section","recs");box.append(el("h3",null,`The chef suggests, for “${u.text}”`),el("p",null,"Illustrative pairings from the menu."));
+      const list=el("div","rec-list");
+      if(!items.length)list.textContent="No matching dishes yet. Try a custom request.";
+      items.forEach(p=>{const b=el("button","btn small",`View ${p.name}`);b.type="button";b.addEventListener("click",()=>openDetail(p));list.append(b)});
+      const c=el("button","btn small primary","Request custom instead");c.type="button";c.addEventListener("click",()=>openInquiry("custom-build"));list.append(c);
+      box.append(list);root.append(box);
+    }
+
+    /* Wiring */
+    $$("[data-close-dialog]").forEach(b=>b.addEventListener("click",e=>e.currentTarget.closest("dialog")?.close()));
+    $$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d)d.close()}));
+    $$("[data-open-inquiry]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();$("#main-nav").classList.remove("open");openInquiry("custom-build")}));
+    const menu=$("[data-menu]");menu.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")!=="true";menu.setAttribute("aria-expanded",String(open));menu.textContent=open?"Close":"Menu";$("#main-nav").classList.toggle("open",open)});
+    $$("#main-nav a").forEach(a=>a.addEventListener("click",()=>{menu.setAttribute("aria-expanded","false");menu.textContent="Menu";$("#main-nav").classList.remove("open")}));
+    $("#year").textContent=String(new Date().getFullYear());
+    $("#stat-fixed").textContent=String(fixed().length);renderFilters();renderFixed();renderCustom();renderUseCases();
+  </script>
+</body>
+</html>
+
+</body></html>
